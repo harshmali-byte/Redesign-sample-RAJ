@@ -46,7 +46,7 @@ function BlogDetailPage() {
   const relatedPosts = getRelatedBlogPosts(slug, 3)
 
   return (
-    <div className="-mx-4 bg-[#d8e3df] px-4 py-6 sm:-mx-6 sm:px-6">
+    <div className="-mx-4 bg-[var(--rp-soft-surface)] px-4 py-6 sm:-mx-6 sm:px-6">
       <div className="mx-auto w-full max-w-3xl space-y-6">
       <Link to="/blog" className="inline-flex items-center gap-2 text-xs font-semibold text-[var(--rp-primary)]">
         <FontAwesomeIcon icon={faArrowLeft} /> Back to Blog

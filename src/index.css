@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --rp-bg: #e9edf3;
-  --rp-surface: #f7f9fd;
-  --rp-soft-surface: #edf2f9;
-  --rp-border: #d6deea;
-  --rp-text: #1f3360;
-  --rp-muted: #5f708f;
-  --rp-primary: #1d3f8f;
-  --rp-primary-2: #274d9b;
-  --rp-accent: #fb8c29;
+  --rp-bg: #f3e7d9;
+  --rp-surface: #f8ecdd;
+  --rp-soft-surface: #f2dfca;
+  --rp-border: #dcc2a8;
+  --rp-text: #3d2b22;
+  --rp-muted: #7a6757;
+  --rp-primary: #4f2f21;
+  --rp-primary-2: #684130;
+  --rp-accent: #d2742f;
 }
 
 html {
@@ -20,8 +20,8 @@ body {
   margin: 0;
   font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
   background:
-    radial-gradient(circle at 0% 0%, #f8fbff 0%, rgba(248, 251, 255, 0) 38%),
-    radial-gradient(circle at 100% 0%, #eef3fa 0%, rgba(238, 243, 250, 0) 45%),
+    radial-gradient(circle at 0% 0%, #fff6ea 0%, rgba(255, 246, 234, 0) 40%),
+    radial-gradient(circle at 100% 0%, #f4e2cc 0%, rgba(244, 226, 204, 0) 46%),
     var(--rp-bg);
   color: var(--rp-text);
 }
@@ -34,7 +34,7 @@ body {
   border: 1px solid var(--rp-border);
   background: var(--rp-surface);
   border-radius: 1rem;
-  box-shadow: 0 8px 22px rgba(31, 51, 96, 0.07);
+  box-shadow: 0 6px 18px rgba(104, 65, 48, 0.08);
 }
 
 .rp-muted {
@@ -52,8 +52,8 @@ body {
 }
 
 .rp-btn-primary:hover {
-  background: #18357a;
-  box-shadow: 0 10px 24px rgba(29, 63, 143, 0.24);
+  background: #3f2418;
+  box-shadow: 0 10px 24px rgba(79, 47, 33, 0.24);
 }
 
 .rp-btn-accent {
@@ -63,8 +63,8 @@ body {
 }
 
 .rp-btn-accent:hover {
-  background: #f17808;
-  box-shadow: 0 6px 16px rgba(251, 140, 41, 0.28);
+  background: #be6224;
+  box-shadow: 0 6px 16px rgba(210, 116, 47, 0.28);
 }
 
 .rp-btn-outline {
@@ -76,7 +76,7 @@ body {
 
 .rp-btn-outline:hover {
   border-color: var(--rp-primary);
-  box-shadow: 0 8px 20px rgba(29, 63, 143, 0.16);
+  box-shadow: 0 8px 20px rgba(79, 47, 33, 0.16);
 }
 
 .rp-dark {
@@ -135,23 +135,23 @@ body {
 }
 
 .rp-page-title {
-  font-size: clamp(1.75rem, 2.8vw, 2.25rem);
-  line-height: 1.12;
+  font-size: clamp(1.7rem, 2.7vw, 2.15rem);
+  line-height: 1.08;
   letter-spacing: -0.02em;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--rp-text);
 }
 
 .rp-section-title {
-  font-size: clamp(1.55rem, 2.4vw, 2rem);
-  line-height: 1.15;
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  line-height: 1.12;
   letter-spacing: -0.02em;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--rp-text);
 }
 
 .rp-subtitle {
-  font-size: 0.95rem;
-  line-height: 1.7;
+  font-size: 0.92rem;
+  line-height: 1.65;
   color: var(--rp-muted);
 }

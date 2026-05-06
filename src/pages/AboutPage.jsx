@@ -29,19 +29,7 @@ function AboutPage() {
 
   return (
     <div className="space-y-8">
-      <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#d9e5f6_0%,#f7f9fd_40%,#e8eff9_100%)] p-6 sm:p-8">
-          <div className="max-w-2xl">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">About Us</p>
-            <h1 className="rp-page-title mt-2">
-              Legacy of quality packaging since 1994.
-            </h1>
-            <p className="rp-subtitle mt-3">
-              Company profile, vision and mission aligned to dependable B2B packaging delivery.
-            </p>
-          </div>
-        </div>
-      </section>
+     
 
       <section className="grid gap-6 rounded-xl border border-[var(--rp-border)] bg-white p-5 md:grid-cols-[1.1fr_1fr] md:p-8">
         <div>
@@ -64,7 +52,7 @@ function AboutPage() {
           {aboutImage ? (
             <img src={aboutImage} alt="About Raj Packers" className="h-full min-h-[280px] w-full object-cover" />
           ) : (
-            <div className="flex h-full min-h-[280px] items-center justify-center bg-[#f3e5d2] p-4 text-sm text-slate-600">
+            <div className="flex h-full min-h-[280px] items-center justify-center bg-[var(--rp-soft-surface)] p-4 text-sm text-slate-600">
               About image placeholder
             </div>
           )}
@@ -106,7 +94,7 @@ function AboutPage() {
           ['Purpose Driven', faBullseye, 'Solutions designed around customer requirements and practical utility.'],
         ].map(([title, icon, body]) => (
           <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e4ebf8] text-[var(--rp-primary)]">
+            <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#ead6bd] text-[var(--rp-primary)]">
               <FontAwesomeIcon icon={icon} className="text-xs" />
             </div>
             <h3 className="mt-3 text-base font-semibold text-slate-900">{title}</h3>
@@ -148,7 +136,7 @@ function AboutPage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#d9e5f6_0%,#f7f9fd_40%,#e8eff9_100%)] p-6 md:p-8">
+        <div className="bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] p-6 md:p-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Let&apos;s Work Together</p>

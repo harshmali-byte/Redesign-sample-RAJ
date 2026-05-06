@@ -21,7 +21,7 @@ function ProductDetailPage() {
       </Link>
 
       <section className="overflow-hidden rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="h-40 bg-[linear-gradient(90deg,#dce7f7_0%,#f7f9fd_40%,#e7eef9_100%)] px-6 py-6 sm:h-52 sm:px-10">
+        <div className="h-40 bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] px-6 py-6 sm:h-52 sm:px-10">
           <div className="flex h-full items-center justify-between gap-6">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Product</p>

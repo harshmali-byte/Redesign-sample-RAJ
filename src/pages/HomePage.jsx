@@ -30,6 +30,9 @@ function TextureBlock({ tone = 'light' }) {
 }
 
 function HomePage() {
+  const homeStats = getHomeStats()
+  const yearsTrust = homeStats[1]?.[0] || company.experience
+
   const heroImage = useMemo(
     () =>
       getImageByKeywords([
@@ -43,25 +46,13 @@ function HomePage() {
 
   return (
     <div className="space-y-8">
-      <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#dbe6f6_0%,#f7f9fd_40%,#e8eef8_100%)] p-6 sm:p-8">
-          <div className="max-w-2xl">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Home</p>
-            <h1 className="rp-page-title mt-2">
-              Premium corrugated packaging for India&apos;s industries.
-            </h1>
-            <p className="rp-subtitle mt-3">
-              Built for dependable B2B delivery, product safety, and scalable packaging operations.
-            </p>
-          </div>
-        </div>
-      </section>
 
-      <section className="grid gap-8 rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:grid-cols-[1.1fr_1fr] lg:p-8">
+      <section className="grid gap-8 rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:grid-cols-[1.08fr_0.92fr] lg:p-8">
         <div className="px-1">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Trusted Since 1994</p>
-          <h2 className="rp-section-title mt-3 max-w-xl">
-            Premium corrugated packaging for India&apos;s industries.
+          <p className="inline-flex rounded-full border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--rp-primary)]">Trusted Since 1994</p>
+          <h2 className="mt-4 max-w-xl text-[clamp(2.1rem,4.3vw,4rem)] font-extrabold leading-[0.96] tracking-[-0.03em] text-[var(--rp-text)]">
+            Premium corrugated packaging for{' '}
+            <span className="text-[var(--rp-accent)] italic">India&apos;s</span> industries.
           </h2>
           <p className="rp-subtitle mt-4 max-w-xl">
             Established in 1994, Raj Packers is among the first corrugated box manufacturers in Vadodara and serves
@@ -69,36 +60,60 @@ function HomePage() {
           </p>
           <div className="mt-6 flex flex-wrap gap-2.5">
             <Link
-              to="/contact"
+              to="/products"
               className="rp-btn-primary rp-clickable inline-flex items-center gap-2 rounded-md px-4 py-2.5 text-xs font-semibold"
             >
-              Request Quote <FontAwesomeIcon icon={faArrowRight} />
+              View Products <FontAwesomeIcon icon={faArrowRight} />
             </Link>
             <Link
-              to="/products"
+              to="/contact"
               className="rp-btn-outline rp-clickable rounded-md px-4 py-2.5 text-xs font-semibold text-[var(--rp-text)]"
             >
-              Explore Products
+              Request a Quote
             </Link>
           </div>
-          <p className="mt-6 text-[11px] text-slate-400">Pharma  |  FMCG  |  Automobile  |  Engineering</p>
+          <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[11px] text-slate-500">
+            <span className="inline-flex items-center gap-1.5">
+              <FontAwesomeIcon icon={faTruckFast} className="text-[10px] text-[var(--rp-accent)]" />
+              Pan-India delivery
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <FontAwesomeIcon icon={faShieldHalved} className="text-[10px] text-[var(--rp-accent)]" />
+              30+ years legacy
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <FontAwesomeIcon icon={faCheckCircle} className="text-[10px] text-[var(--rp-accent)]" />
+              First HDPE laminated in Gujarat
+            </span>
+          </div>
         </div>
-        <div className="rounded-xl bg-[var(--rp-soft-surface)] p-4">
+        <div className="relative rounded-[1.35rem] border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-3 shadow-[0_8px_20px_rgba(79,47,33,0.12)]">
+          <span className="absolute left-8 top-1.5 h-3 w-14 -rotate-[8deg] rounded-sm bg-[#e8cf6d]/85 shadow-sm" />
+          <span className="absolute right-8 top-4 rotate-[9deg] rounded border border-[#d38e54] bg-[#f5d8b6] px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[#b85a22]">
+            Made in Vadodara
+          </span>
           {heroImage ? (
             <img
               src={heroImage}
               alt="Corrugated packaging by Raj Packers"
-              className="h-full min-h-[220px] w-full rounded-lg object-cover"
+              className="h-full min-h-[220px] w-full rounded-[1rem] object-cover"
             />
           ) : (
             <TextureBlock />
           )}
+          <div className="absolute bottom-5 left-5 rounded-lg bg-[var(--rp-primary)] px-3 py-2 text-white shadow-lg">
+            <p className="text-[9px] font-semibold uppercase tracking-[0.14em] text-[#f0d7be]">Years of trust</p>
+            <p className="text-3xl font-extrabold leading-none">{yearsTrust}</p>
+          </div>
+          <div className="absolute bottom-5 right-5 rounded-full bg-[var(--rp-accent)] px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.12em] text-white shadow-sm">
+            QC Verified
+          </div>
         </div>
       </section>
 
-      <section className="grid grid-cols-2 gap-4 rounded-xl border border-[var(--rp-border)] bg-white px-4 py-7 text-center sm:grid-cols-4">
-        {getHomeStats().map(([value, label]) => (
-          <div key={label}>
+      <section className="grid grid-cols-2 gap-0 overflow-hidden rounded-xl border border-[var(--rp-border)] bg-white text-center sm:grid-cols-4">
+        {homeStats.map(([value, label]) => (
+          <div key={label} className="border-r border-[var(--rp-border)] px-4 py-6 last:border-r-0 [&:nth-child(2)]:sm:border-r [&:nth-child(2)]:border-r-0">
             <p className="text-lg font-semibold text-[var(--rp-primary)]">{value}</p>
             <p className="mt-1 text-[11px] text-slate-500">{label}</p>
           </div>
@@ -108,7 +123,7 @@ function HomePage() {
       <section className="rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:p-8">
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">About Us</p>
+          <p className="inline-flex rounded-full border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--rp-accent)]">About Us</p>
           <h2 className="rp-section-title mt-3">
             Best corrugated box manufacturers in Vadodara.
           </h2>
@@ -189,7 +204,7 @@ function HomePage() {
             ['24/7 Support', faCheckCircle, 'Responsive assistance for uninterrupted packaging operations.'],
           ].map(([title, icon, text]) => (
             <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e4ebf8] text-[var(--rp-primary)]">
+              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#ead6bd] text-[var(--rp-primary)]">
                 <FontAwesomeIcon icon={icon} className="text-xs" />
               </div>
               <h3 className="mt-3 text-sm font-semibold text-slate-800">{title}</h3>
@@ -200,7 +215,7 @@ function HomePage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#dbe6f6_0%,#f7f9fd_40%,#e8eef8_100%)] p-8">
+        <div className="bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] p-8">
         <div className="grid gap-8 md:grid-cols-[1.1fr_1fr] md:items-center">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Request Consultation</p>

@@ -6,9 +6,9 @@ import { getImageForBlogPost } from '../utils/blogImages'
 
 function BlogThumb({ index, image, title }) {
   const tones = [
-    'from-[#efe1ce] to-[#d6b58e]',
-    'from-[#e6edf6] to-[#b8c9df]',
-    'from-[#f3e8d8] to-[#e4c9a7]',
+    'from-[#f3dfc6] to-[#e5c8a6]',
+    'from-[#f5e4ce] to-[#dfbb92]',
+    'from-[#f0dac0] to-[#d9b183]',
   ]
   const tone = tones[index % tones.length]
 
@@ -35,16 +35,7 @@ function BlogThumb({ index, image, title }) {
 function BlogPage() {
   return (
     <div className="space-y-8">
-      <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#d7e4f7_0%,#f7f9fd_36%,#e5edf9_100%)] p-6 sm:p-8">
-          <div className="max-w-lg">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Blog</p>
-            <h1 className="rp-page-title mt-2">
-              Insights on corrugated packaging and B2B supply needs.
-            </h1>
-          </div>
-        </div>
-      </section>
+      
 
       <section className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {blogPosts.map((post, index) => (

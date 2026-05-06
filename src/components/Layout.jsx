@@ -19,7 +19,7 @@ function Layout() {
   return (
     <div className="min-h-screen text-slate-900">
       <header className="sticky top-0 z-40 border-b border-[var(--rp-border)] bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
-        <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-2.5 sm:px-6">
           <Link to="/" className="flex items-center gap-2.5">
             {logoImage ? (
               <img src={logoImage} alt={`${company.name} logo`} className="h-9 w-auto object-contain sm:h-10" />
@@ -34,7 +34,7 @@ function Layout() {
                 key={link.label}
                 to={link.to}
                 className={({ isActive }) =>
-                  `rp-clickable rounded-md px-3 py-2 text-xs font-medium transition ${
+                  `rp-clickable rounded-md px-3 py-1.5 text-[11px] font-semibold transition ${
                     isActive
                       ? 'bg-[var(--rp-primary)] text-white shadow-sm'
                       : 'text-slate-500 hover:bg-[var(--rp-soft-surface)] hover:text-[var(--rp-primary)]'
@@ -46,7 +46,7 @@ function Layout() {
             ))}
           </nav>
 
-          <Link to="/contact" className="rp-btn-accent rp-clickable hidden rounded-md px-3 py-1.5 text-[11px] font-semibold md:inline-flex">
+          <Link to="/contact" className="rp-btn-accent rp-clickable hidden rounded-md px-3 py-1 text-[11px] font-semibold md:inline-flex">
             Get Quote
           </Link>
 
