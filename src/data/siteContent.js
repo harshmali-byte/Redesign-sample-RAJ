@@ -1,3 +1,12 @@
+import corrugatedBoxImg from '../assets/Corrugated-Box.webp'
+import printedCartonsImg from '../assets/Printed-Cartons.webp'
+import corrugatedRollImg from '../assets/Corrugated-Roll.webp'
+import corrugatedSheetsImg from '../assets/corrugated-sheets.jpg'
+import dieCutBoxesImg from '../assets/Die-Cut-Boxes.webp'
+import heavyDutyBoxesImg from '../assets/heavy-duty-corrugated-pallet-boxes.webp'
+import eFluteCartonsImg from '../assets/E-Flute-Boxes.webp'
+import hdpeLaminatedBoxesImg from '../assets/hdpe-laminated-box.webp'
+
 export const company = {
   name: 'Raj Packers',
   tagline: 'Premium corrugated packaging for India\'s industries.',
@@ -25,6 +34,7 @@ export const products = [
     name: 'Corrugated Box',
     shortDescription: 'Suitable for transit protection, stacking safety, and product-specific custom sizing.',
     keywords: ['corrugated box', 'shipping box', 'master carton'],
+    image: corrugatedBoxImg,
   },
   {
     slug: 'printed-cartons',
@@ -32,42 +42,49 @@ export const products = [
     shortDescription:
       'Go-to printed paperboard solution when the product is light in weight and doesn’t require heavy corrugation.',
     keywords: ['printed cartons', 'printed box', 'pharma', 'fmcg'],
+    image: printedCartonsImg,
   },
   {
     slug: 'corrugated-roll',
     name: 'Corrugated Roll',
     shortDescription: 'Flexible rolls for surface protection, wrapping and cushioning during transport.',
     keywords: ['corrugated roll', 'roll'],
+    image: corrugatedRollImg,
   },
   {
     slug: 'corrugated-sheets',
     name: 'Corrugated Sheets',
     shortDescription: 'Flat sheets for interleaving, layering and custom in-plant fabrication.',
     keywords: ['corrugated sheets', 'sheets'],
+    image: corrugatedSheetsImg,
   },
   {
     slug: 'die-cut-boxes',
     name: 'Die-Cut Boxes',
     shortDescription: 'Profiled boxes designed for specific product shapes and branding layouts.',
     keywords: ['die-cut boxes', 'die cut'],
+    image: dieCutBoxesImg,
   },
   {
     slug: 'heavy-duty-boxes',
     name: 'Heavy Duty Boxes',
     shortDescription: 'High-strength multi-ply constructions for heavy or high-value industrial products.',
     keywords: ['heavy duty box', 'export packaging'],
+    image: heavyDutyBoxesImg,
   },
   {
     slug: 'e-flute-cartons',
     name: 'E-Flute Cartons',
     shortDescription: 'Compact, premium-looking cartons that balance appearance with structural performance.',
     keywords: ['e-flute', 'e flute'],
+    image: eFluteCartonsImg,
   },
   {
     slug: 'hdpe-laminated-boxes',
     name: 'HDPE Laminated Boxes',
     shortDescription: 'Laminated corrugated boxes for superior moisture resistance and rough handling.',
     keywords: ['hdpe laminated boxes', 'laminated'],
+    image: hdpeLaminatedBoxesImg,
   },
 ]
 

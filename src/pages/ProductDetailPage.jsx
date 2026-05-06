@@ -12,7 +12,7 @@ function ProductDetailPage() {
     return <Navigate to="/products" replace />
   }
 
-  const image = getImageByKeywords([product.name, ...(product.keywords || [])])
+  const image = product.image || getImageByKeywords([product.name, ...(product.keywords || [])])
 
   return (
     <div className="space-y-8">
