@@ -28,19 +28,7 @@ function AboutPage() {
 
   return (
     <div className="space-y-8">
-      <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#dcebdc_0%,#ffffff_40%,#f4e6cd_100%)] p-6 sm:p-8">
-          <div className="max-w-2xl">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">About Us</p>
-            <h1 className="rp-page-title mt-2">
-              Legacy of quality packaging since 1994.
-            </h1>
-            <p className="rp-subtitle mt-3">
-              Company profile, vision and mission aligned to dependable B2B packaging delivery.
-            </p>
-          </div>
-        </div>
-      </section>
+     
 
       <section className="grid gap-6 rounded-xl border border-[var(--rp-border)] bg-white p-5 md:grid-cols-[1.1fr_1fr] md:p-8">
         <div>
@@ -152,7 +140,7 @@ function AboutPage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#dcebdc_0%,#ffffff_40%,#f4e6cd_100%)] p-6 md:p-8">
+        <div className=" p-6 md:p-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Let&apos;s Work Together</p>

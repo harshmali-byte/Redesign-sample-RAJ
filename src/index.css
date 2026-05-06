@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --rp-bg: #f5f5f4;
-  --rp-surface: #ffffff;
-  --rp-soft-surface: #f6f6f3;
-  --rp-border: #e7e5e4;
-  --rp-text: #1f2937;
-  --rp-muted: #6b7280;
-  --rp-primary: #111b4a;
-  --rp-primary-2: #182558;
-  --rp-accent: #fb8c29;
+  --rp-bg: #d4b27e;
+  --rp-surface: #e5c58f;
+  --rp-soft-surface: #dbb980;
+  --rp-border: #be955f;
+  --rp-text: #1f2f6a;
+  --rp-muted: #4f5465;
+  --rp-primary: #1f2f6a;
+  --rp-primary-2: #2d3f7d;
+  --rp-accent: #a36f2a;
 }
 
 html {
@@ -61,8 +61,8 @@ button:disabled,
 }
 
 .rp-btn-primary:hover {
-  background: #0b1338;
-  box-shadow: 0 6px 16px rgba(17, 27, 74, 0.22);
+  background: #152452;
+  box-shadow: 0 6px 16px rgba(31, 47, 106, 0.26);
 }
 
 .rp-btn-accent {
@@ -72,8 +72,8 @@ button:disabled,
 }
 
 .rp-btn-accent:hover {
-  background: #f17808;
-  box-shadow: 0 6px 16px rgba(251, 140, 41, 0.28);
+  background: #875a1f;
+  box-shadow: 0 6px 16px rgba(163, 111, 42, 0.32);
 }
 
 .rp-btn-outline {

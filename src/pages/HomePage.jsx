@@ -18,8 +18,8 @@ function TextureBlock({ tone = 'light' }) {
   const base = tone === 'light' ? 'bg-[#f7e8d5]' : 'bg-[#f0dcc3]'
   return (
     <div className={`h-full min-h-[190px] rounded-xl ${base} p-3`}>
-      <div className="h-full rounded-lg bg-[linear-gradient(180deg,#d1aa80_0%,#c89763_100%)] p-2">
-        <div className="flex h-full flex-col justify-center gap-1 rounded-md bg-[linear-gradient(180deg,#e7c39c_0%,#c58c58_100%)] px-3">
+      <div className="h-full rounded-lg bg-[var(--rp-soft-surface)] p-2">
+        <div className="flex h-full flex-col justify-center gap-1 rounded-md bg-[var(--rp-soft-surface)] px-3">
           {Array.from({ length: 9 }).map((_, idx) => (
             <span key={idx} className="block h-2 rounded bg-[#b57b46]/65" />
           ))}
@@ -43,20 +43,7 @@ function HomePage() {
 
   return (
     <div className="space-y-8">
-      <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#d9ecf8_0%,#ffffff_40%,#f7e7d5_100%)] p-6 sm:p-8">
-          <div className="max-w-2xl">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Home</p>
-            <h1 className="rp-page-title mt-2">
-              Premium corrugated packaging for India&apos;s industries.
-            </h1>
-            <p className="rp-subtitle mt-3">
-              Built for dependable B2B delivery, product safety, and scalable packaging operations.
-            </p>
-          </div>
-        </div>
-      </section>
-
+    
       <section className="grid gap-8 rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:grid-cols-[1.1fr_1fr] lg:p-8">
         <div className="px-1">
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Trusted Since 1994</p>
@@ -205,7 +192,7 @@ function HomePage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#d9ecf8_0%,#ffffff_40%,#f7e7d5_100%)] p-8">
+        <div className=" p-8">
         <div className="grid gap-8 md:grid-cols-[1.1fr_1fr] md:items-center">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Request Consultation</p>
@@ -231,13 +218,6 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="py-2 text-center text-[11px] text-slate-400">
-        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
-          {['Home', 'About Us', 'Products', 'Blog', 'Contact Us'].map((item) => (
-            <span key={item}>{item}</span>
-          ))}
-        </div>
-      </section>
     </div>
   )
 }
