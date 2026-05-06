@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --rp-bg: #f5f5f4;
-  --rp-surface: #ffffff;
-  --rp-soft-surface: #f6f6f3;
-  --rp-border: #e7e5e4;
-  --rp-text: #1f2937;
-  --rp-muted: #6b7280;
-  --rp-primary: #111b4a;
-  --rp-primary-2: #182558;
+  --rp-bg: #e9edf3;
+  --rp-surface: #f7f9fd;
+  --rp-soft-surface: #edf2f9;
+  --rp-border: #d6deea;
+  --rp-text: #1f3360;
+  --rp-muted: #5f708f;
+  --rp-primary: #1d3f8f;
+  --rp-primary-2: #274d9b;
   --rp-accent: #fb8c29;
 }
 
@@ -19,7 +19,10 @@ html {
 body {
   margin: 0;
   font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
-  background: var(--rp-bg);
+  background:
+    radial-gradient(circle at 0% 0%, #f8fbff 0%, rgba(248, 251, 255, 0) 38%),
+    radial-gradient(circle at 100% 0%, #eef3fa 0%, rgba(238, 243, 250, 0) 45%),
+    var(--rp-bg);
   color: var(--rp-text);
 }
 
@@ -31,7 +34,7 @@ body {
   border: 1px solid var(--rp-border);
   background: var(--rp-surface);
   border-radius: 1rem;
-  box-shadow: 0 1px 2px rgba(31, 41, 55, 0.05);
+  box-shadow: 0 8px 22px rgba(31, 51, 96, 0.07);
 }
 
 .rp-muted {
@@ -49,8 +52,8 @@ body {
 }
 
 .rp-btn-primary:hover {
-  background: #0b1338;
-  box-shadow: 0 6px 16px rgba(17, 27, 74, 0.22);
+  background: #18357a;
+  box-shadow: 0 10px 24px rgba(29, 63, 143, 0.24);
 }
 
 .rp-btn-accent {
@@ -73,7 +76,7 @@ body {
 
 .rp-btn-outline:hover {
   border-color: var(--rp-primary);
-  box-shadow: 0 4px 12px rgba(17, 27, 74, 0.12);
+  box-shadow: 0 8px 20px rgba(29, 63, 143, 0.16);
 }
 
 .rp-dark {
@@ -100,6 +103,35 @@ body {
 
 .rp-link:hover {
   color: var(--rp-primary);
+}
+
+/* Theme bridge for existing Tailwind utility usage */
+.bg-white {
+  background-color: var(--rp-surface) !important;
+}
+
+.bg-white\/95 {
+  background-color: color-mix(in srgb, var(--rp-surface) 95%, transparent) !important;
+}
+
+.bg-white\/85 {
+  background-color: color-mix(in srgb, var(--rp-surface) 85%, transparent) !important;
+}
+
+.bg-white\/30,
+.bg-white\/25 {
+  background-color: color-mix(in srgb, var(--rp-surface) 28%, transparent) !important;
+}
+
+.text-slate-900,
+.text-slate-800 {
+  color: var(--rp-text) !important;
+}
+
+.text-slate-700,
+.text-slate-600,
+.text-slate-500 {
+  color: var(--rp-muted) !important;
 }
 
 .rp-page-title {

@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faArrowRight, faBullseye, faEye, faLightbulb, faTrophy } from '@fortawesome/free-solid-svg-icons'
 import SectionIntro from '../components/SectionIntro'
+import { getAboutStats } from '../data/siteContent'
 import { getImageByKeywords } from '../utils/blogImages'
 
 function AboutPage() {
@@ -29,7 +30,7 @@ function AboutPage() {
   return (
     <div className="space-y-8">
       <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#dcebdc_0%,#ffffff_40%,#f4e6cd_100%)] p-6 sm:p-8">
+        <div className="h-44 bg-[linear-gradient(90deg,#d9e5f6_0%,#f7f9fd_40%,#e8eff9_100%)] p-6 sm:p-8">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">About Us</p>
             <h1 className="rp-page-title mt-2">
@@ -50,12 +51,7 @@ function AboutPage() {
             description="Trusted corrugated box manufacturing expertise serving industrial businesses in Vadodara and beyond."
           />
           <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-4">
-            {[
-              ['1994', 'Established'],
-              ['30+', 'Years Experience'],
-              ['14km', 'From Vadodara'],
-              ['B2B', 'Industry Focus'],
-            ].map(([value, label]) => (
+            {getAboutStats().map(([value, label]) => (
               <article key={label} className="rounded-lg border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-3">
                 <p className="text-xl font-semibold text-[var(--rp-primary)]">{value}</p>
                 <p className="mt-1 text-[11px] text-slate-500">{label}</p>
@@ -110,7 +106,7 @@ function AboutPage() {
           ['Purpose Driven', faBullseye, 'Solutions designed around customer requirements and practical utility.'],
         ].map(([title, icon, body]) => (
           <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#fff1e5] text-[var(--rp-accent)]">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e4ebf8] text-[var(--rp-primary)]">
               <FontAwesomeIcon icon={icon} className="text-xs" />
             </div>
             <h3 className="mt-3 text-base font-semibold text-slate-900">{title}</h3>
@@ -152,7 +148,7 @@ function AboutPage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#dcebdc_0%,#ffffff_40%,#f4e6cd_100%)] p-6 md:p-8">
+        <div className="bg-[linear-gradient(90deg,#d9e5f6_0%,#f7f9fd_40%,#e8eff9_100%)] p-6 md:p-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Let&apos;s Work Together</p>

@@ -11,7 +11,7 @@ import {
 import { Link } from 'react-router-dom'
 import SectionIntro from '../components/SectionIntro'
 import ProductCard from '../components/ProductCard'
-import { company, industries, products } from '../data/siteContent'
+import { company, getHomeStats, industries, products } from '../data/siteContent'
 import { getImageByKeywords } from '../utils/blogImages'
 
 function TextureBlock({ tone = 'light' }) {
@@ -44,7 +44,7 @@ function HomePage() {
   return (
     <div className="space-y-8">
       <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#d9ecf8_0%,#ffffff_40%,#f7e7d5_100%)] p-6 sm:p-8">
+        <div className="h-44 bg-[linear-gradient(90deg,#dbe6f6_0%,#f7f9fd_40%,#e8eef8_100%)] p-6 sm:p-8">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Home</p>
             <h1 className="rp-page-title mt-2">
@@ -83,7 +83,7 @@ function HomePage() {
           </div>
           <p className="mt-6 text-[11px] text-slate-400">Pharma  |  FMCG  |  Automobile  |  Engineering</p>
         </div>
-        <div className="rounded-xl bg-[#f5e7d6] p-4">
+        <div className="rounded-xl bg-[var(--rp-soft-surface)] p-4">
           {heroImage ? (
             <img
               src={heroImage}
@@ -97,12 +97,7 @@ function HomePage() {
       </section>
 
       <section className="grid grid-cols-2 gap-4 rounded-xl border border-[var(--rp-border)] bg-white px-4 py-7 text-center sm:grid-cols-4">
-        {[
-          [company.founded, 'Established'],
-          [company.experience, 'Years of Trust'],
-          ['6+', 'Core Product Types'],
-          ['POR GIDC', 'Plant Location'],
-        ].map(([value, label]) => (
+        {getHomeStats().map(([value, label]) => (
           <div key={label}>
             <p className="text-lg font-semibold text-[var(--rp-primary)]">{value}</p>
             <p className="mt-1 text-[11px] text-slate-500">{label}</p>
@@ -194,7 +189,7 @@ function HomePage() {
             ['24/7 Support', faCheckCircle, 'Responsive assistance for uninterrupted packaging operations.'],
           ].map(([title, icon, text]) => (
             <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#fff2e7] text-[var(--rp-accent)]">
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e4ebf8] text-[var(--rp-primary)]">
                 <FontAwesomeIcon icon={icon} className="text-xs" />
               </div>
               <h3 className="mt-3 text-sm font-semibold text-slate-800">{title}</h3>
@@ -205,7 +200,7 @@ function HomePage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#d9ecf8_0%,#ffffff_40%,#f7e7d5_100%)] p-8">
+        <div className="bg-[linear-gradient(90deg,#dbe6f6_0%,#f7f9fd_40%,#e8eef8_100%)] p-8">
         <div className="grid gap-8 md:grid-cols-[1.1fr_1fr] md:items-center">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Request Consultation</p>

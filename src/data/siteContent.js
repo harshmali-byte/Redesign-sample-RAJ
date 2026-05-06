@@ -90,6 +90,32 @@ export const products = [
 
 export const industries = ['Pharmaceutical', 'FMCG', 'Automobile', 'Engineering']
 
+function getYearsExperience() {
+  const foundedYear = Number(company.founded)
+  const currentYear = new Date().getFullYear()
+  if (!Number.isFinite(foundedYear)) return company.experience
+  const years = Math.max(currentYear - foundedYear, 1)
+  return `${years}+`
+}
+
+export function getHomeStats() {
+  return [
+    [company.founded, 'Established'],
+    [getYearsExperience(), 'Years of Trust'],
+    [`${products.length}+`, 'Core Product Types'],
+    ['POR GIDC', 'Plant Location'],
+  ]
+}
+
+export function getAboutStats() {
+  return [
+    [company.founded, 'Established'],
+    [getYearsExperience(), 'Years Experience'],
+    ['14km', 'From Vadodara'],
+    ['B2B', 'Industry Focus'],
+  ]
+}
+
 export const blogPosts = [
   {
     slug: 'top-corrugated-box-manufacturers-vadodara',
