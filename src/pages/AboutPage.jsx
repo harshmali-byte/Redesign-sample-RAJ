@@ -56,7 +56,7 @@ function AboutPage() {
               ['14km', 'From Vadodara'],
               ['B2B', 'Industry Focus'],
             ].map(([value, label]) => (
-              <article key={label} className="rounded-lg border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-3">
+              <article key={label} className="rp-hover-card rounded-lg border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-3">
                 <p className="text-xl font-semibold text-[var(--rp-primary)]">{value}</p>
                 <p className="mt-1 text-[11px] text-slate-500">{label}</p>
               </article>
@@ -109,7 +109,7 @@ function AboutPage() {
           ['Industry Trust', faTrophy, 'Known for reliable delivery and quality consistency in B2B operations.'],
           ['Purpose Driven', faBullseye, 'Solutions designed around customer requirements and practical utility.'],
         ].map(([title, icon, body]) => (
-          <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
+          <article key={title} className="rp-hover-card rounded-xl border border-[var(--rp-border)] bg-white p-5">
             <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#fff1e5] text-[var(--rp-accent)]">
               <FontAwesomeIcon icon={icon} className="text-xs" />
             </div>
@@ -124,7 +124,7 @@ function AboutPage() {
           <button
             type="button"
             onClick={() => setActiveTab('vision')}
-            className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition ${
+            className={`rp-clickable inline-flex items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition ${
               activeTab === 'vision' ? 'bg-[var(--rp-primary)] text-white' : 'bg-[var(--rp-soft-surface)] text-slate-600'
             }`}
           >
@@ -134,7 +134,7 @@ function AboutPage() {
           <button
             type="button"
             onClick={() => setActiveTab('mission')}
-            className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition ${
+            className={`rp-clickable inline-flex items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition ${
               activeTab === 'mission' ? 'bg-[var(--rp-primary)] text-white' : 'bg-[var(--rp-soft-surface)] text-slate-600'
             }`}
           >

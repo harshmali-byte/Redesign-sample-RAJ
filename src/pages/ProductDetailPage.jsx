@@ -16,7 +16,7 @@ function ProductDetailPage() {
 
   return (
     <div className="space-y-8">
-      <Link to="/products" className="inline-flex items-center gap-2 text-xs font-semibold text-[var(--rp-primary)]">
+      <Link to="/products" className="rp-clickable inline-flex items-center gap-2 text-xs font-semibold text-[var(--rp-primary)]">
         <FontAwesomeIcon icon={faArrowLeft} /> Back to Products
       </Link>
 

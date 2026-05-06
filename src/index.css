@@ -23,6 +23,18 @@ body {
   color: var(--rp-text);
 }
 
+a,
+button,
+[role="button"],
+.rp-clickable {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
 #root {
   min-height: 100vh;
 }
@@ -90,8 +102,57 @@ body {
   transition: transform 0.16s ease, box-shadow 0.16s ease, opacity 0.2s ease;
 }
 
+.rp-clickable:hover {
+  transform: translateY(-1px);
+}
+
 .rp-clickable:active {
   transform: translateY(1px) scale(0.985);
+}
+
+.rp-interactive-card {
+  position: relative;
+  isolation: isolate;
+  cursor: pointer;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease,
+    background-color 0.22s ease;
+}
+
+.rp-interactive-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  box-shadow: 0 16px 36px rgba(17, 27, 74, 0.12);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.rp-interactive-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--rp-primary) 26%, var(--rp-border));
+}
+
+.rp-interactive-card:hover::after {
+  opacity: 1;
+}
+
+.rp-interactive-card:active {
+  transform: translateY(-1px) scale(0.995);
+}
+
+.rp-hover-card {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rp-hover-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--rp-accent) 28%, var(--rp-border));
+  box-shadow: 0 12px 28px rgba(31, 41, 55, 0.08);
 }
 
 .rp-link {

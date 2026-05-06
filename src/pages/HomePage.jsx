@@ -150,14 +150,14 @@ function HomePage() {
         </div>
 
         <div className="mt-6 grid gap-4 md:grid-cols-2">
-          <article className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
+            <article className="rp-hover-card rounded-xl border border-[var(--rp-border)] bg-white p-5">
             <h3 className="text-base font-semibold text-[var(--rp-primary)]">Our Vision</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               EXPERIMENT - INNOVATE - DELIVER SATISFACTION TO CUSTOMER, while providing products at competitive costs
               with consistency in quality and service.
             </p>
           </article>
-          <article className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
+          <article className="rp-hover-card rounded-xl border border-[var(--rp-border)] bg-white p-5">
             <h3 className="text-base font-semibold text-[var(--rp-primary)]">Our Mission</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               Achieve industry leadership by continuously improving product management systems while complying with
@@ -193,7 +193,7 @@ function HomePage() {
             ['Affordable Solutions', faBoxOpen, 'Designed as per requirement so cost and performance stay balanced.'],
             ['24/7 Support', faCheckCircle, 'Responsive assistance for uninterrupted packaging operations.'],
           ].map(([title, icon, text]) => (
-            <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
+          <article key={title} className="rp-hover-card rounded-xl border border-[var(--rp-border)] bg-white p-5">
               <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#fff2e7] text-[var(--rp-accent)]">
                 <FontAwesomeIcon icon={icon} className="text-xs" />
               </div>

@@ -21,7 +21,7 @@ function ContactPage() {
       </section>
 
       <section className="grid gap-4 lg:grid-cols-[1.05fr_0.95fr]">
-        <article className="rounded-xl border border-[var(--rp-border)] bg-white p-6">
+        <article className="rp-hover-card rounded-xl border border-[var(--rp-border)] bg-white p-6">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--rp-primary)]">Contact Information</p>
           <ul className="mt-4 space-y-4 text-sm text-slate-700">
             <li className="flex items-start gap-3">
@@ -54,7 +54,7 @@ function ContactPage() {
           </div>
         </article>
 
-        <article className="rounded-xl border border-[var(--rp-border)] bg-white p-6">
+        <article className="rp-hover-card rounded-xl border border-[var(--rp-border)] bg-white p-6">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--rp-primary)]">Send Inquiry</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <input

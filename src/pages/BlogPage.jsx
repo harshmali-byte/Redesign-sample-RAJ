@@ -48,7 +48,12 @@ function BlogPage() {
 
       <section className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {blogPosts.map((post, index) => (
-          <article key={post.slug} className="rounded-md border border-[var(--rp-border)] bg-white p-3">
+          <Link
+            key={post.slug}
+            to={`/blog/${post.slug}`}
+            className="group rp-interactive-card rounded-md border border-[var(--rp-border)] bg-white p-3 text-inherit no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--rp-primary)]"
+            aria-label={`Read ${post.title}`}
+          >
             <BlogThumb index={index} image={getImageForBlogPost(post)} title={post.title} />
             <div className="pt-3">
               <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-400">
@@ -56,14 +61,11 @@ function BlogPage() {
               </p>
               <h3 className="mt-2 line-clamp-2 text-sm font-semibold leading-5 text-slate-800">{post.title}</h3>
               <p className="mt-2 line-clamp-3 text-xs leading-5 text-slate-500">{post.excerpt}</p>
-              <Link
-                to={`/blog/${post.slug}`}
-                className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[var(--rp-primary)]"
-              >
-                Read More <FontAwesomeIcon icon={faArrowRight} className="text-[10px]" />
-              </Link>
+              <span className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[var(--rp-primary)]">
+                Read More <FontAwesomeIcon icon={faArrowRight} className="text-[10px] transition-transform duration-200 group-hover:translate-x-0.5" />
+              </span>
             </div>
-          </article>
+          </Link>
         ))}
       </section>
     </div>
