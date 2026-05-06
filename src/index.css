@@ -1,15 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --rp-bg: #f3e7d9;
-  --rp-surface: #f8ecdd;
-  --rp-soft-surface: #f2dfca;
-  --rp-border: #dcc2a8;
-  --rp-text: #3d2b22;
-  --rp-muted: #7a6757;
-  --rp-primary: #4f2f21;
-  --rp-primary-2: #684130;
-  --rp-accent: #d2742f;
+  --rp-bg: #696c72;
+  --rp-surface: honeydew;
+  --rp-card-surface: var(--rp-surface);
+  --rp-soft-surface: #eaf0f8;
+  --rp-alt-surface-1: var(--rp-surface);
+  --rp-alt-surface-2: var(--rp-soft-surface);
+  --rp-border: #d3ddea;
+  --rp-text: #1f3151;
+  --rp-muted: #5f7090;
+  --rp-primary: #1f4688;
+  --rp-primary-2: #2a569f;
+  --rp-accent: #f08a2d;
 }
 
 html {
@@ -20,8 +23,8 @@ body {
   margin: 0;
   font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
   background:
-    radial-gradient(circle at 0% 0%, #fff6ea 0%, rgba(255, 246, 234, 0) 40%),
-    radial-gradient(circle at 100% 0%, #f4e2cc 0%, rgba(244, 226, 204, 0) 46%),
+    radial-gradient(circle at 0% 0%, #f8fbff 0%, rgba(248, 251, 255, 0) 40%),
+    radial-gradient(circle at 100% 0%, #edf2fa 0%, rgba(237, 242, 250, 0) 46%),
     var(--rp-bg);
   color: var(--rp-text);
 }
@@ -32,9 +35,27 @@ body {
 
 .rp-card {
   border: 1px solid var(--rp-border);
-  background: var(--rp-surface);
+  background: var(--rp-card-surface);
   border-radius: 1rem;
-  box-shadow: 0 6px 18px rgba(104, 65, 48, 0.08);
+  box-shadow: 0 6px 18px rgba(31, 70, 136, 0.08);
+}
+
+.rp-soft-card {
+  border: 1px solid var(--rp-border);
+  background: var(--rp-soft-surface);
+  border-radius: 0.75rem;
+}
+
+.rp-band {
+  background: linear-gradient(90deg, #d9e5f7 0%, #f7f9fd 40%, #e6eef9 100%);
+}
+
+.rp-page-stack > section.rp-card:nth-of-type(odd) {
+  background: var(--rp-alt-surface-1);
+}
+
+.rp-page-stack > section.rp-card:nth-of-type(even) {
+  background: var(--rp-alt-surface-2);
 }
 
 .rp-muted {
@@ -52,8 +73,8 @@ body {
 }
 
 .rp-btn-primary:hover {
-  background: #3f2418;
-  box-shadow: 0 10px 24px rgba(79, 47, 33, 0.24);
+  background: #163a74;
+  box-shadow: 0 10px 24px rgba(31, 70, 136, 0.26);
 }
 
 .rp-btn-accent {
@@ -63,8 +84,8 @@ body {
 }
 
 .rp-btn-accent:hover {
-  background: #be6224;
-  box-shadow: 0 6px 16px rgba(210, 116, 47, 0.28);
+  background: #e27916;
+  box-shadow: 0 6px 16px rgba(240, 138, 45, 0.28);
 }
 
 .rp-btn-outline {
@@ -76,7 +97,7 @@ body {
 
 .rp-btn-outline:hover {
   border-color: var(--rp-primary);
-  box-shadow: 0 8px 20px rgba(79, 47, 33, 0.16);
+  box-shadow: 0 8px 20px rgba(31, 70, 136, 0.16);
 }
 
 .rp-dark {

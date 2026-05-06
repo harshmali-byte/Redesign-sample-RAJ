@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 function ProductCard({ product }) {
   return (
-    <article className="group rp-clickable flex h-full flex-col overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white transition-shadow duration-200 hover:shadow-sm">
+    <article className="group rp-card rp-clickable flex h-full flex-col overflow-hidden rounded-lg transition-shadow duration-200 hover:shadow-sm">
       {product.image ? (
         <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--rp-soft-surface)]">
           <img

@@ -28,10 +28,10 @@ function AboutPage() {
   }
 
   return (
-    <div className="space-y-8">
+    <div className="rp-page-stack space-y-8">
      
 
-      <section className="grid gap-6 rounded-xl border border-[var(--rp-border)] bg-white p-5 md:grid-cols-[1.1fr_1fr] md:p-8">
+                                                                                                                               <section className="rp-card grid gap-6 rounded-xl p-5 md:grid-cols-[1.1fr_1fr] md:p-8">
         <div>
           <SectionIntro
             eyebrow="About Us"
@@ -40,7 +40,7 @@ function AboutPage() {
           />
           <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-4">
             {getAboutStats().map(([value, label]) => (
-              <article key={label} className="rounded-lg border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-3">
+              <article key={label} className="rp-soft-card p-3">
                 <p className="text-xl font-semibold text-[var(--rp-primary)]">{value}</p>
                 <p className="mt-1 text-[11px] text-slate-500">{label}</p>
               </article>
@@ -48,7 +48,7 @@ function AboutPage() {
           </div>
         </div>
 
-        <div className="overflow-hidden rounded-xl border border-[var(--rp-border)] bg-[var(--rp-soft-surface)]">
+        <div className="rp-soft-card overflow-hidden rounded-xl">
           {aboutImage ? (
             <img src={aboutImage} alt="About Raj Packers" className="h-full min-h-[280px] w-full object-cover" />
           ) : (
@@ -59,7 +59,7 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white p-5 md:p-8">
+      <section className="rp-card rounded-xl p-5 md:p-8">
         <SectionIntro
           eyebrow="About Us"
           title="Best corrugated box manufacturers in Vadodara."
@@ -93,8 +93,8 @@ function AboutPage() {
           ['Industry Trust', faTrophy, 'Known for reliable delivery and quality consistency in B2B operations.'],
           ['Purpose Driven', faBullseye, 'Solutions designed around customer requirements and practical utility.'],
         ].map(([title, icon, body]) => (
-          <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#ead6bd] text-[var(--rp-primary)]">
+          <article key={title} className="rp-card rounded-xl p-5">
+            <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#e0e9f8] text-[var(--rp-primary)]">
               <FontAwesomeIcon icon={icon} className="text-xs" />
             </div>
             <h3 className="mt-3 text-base font-semibold text-slate-900">{title}</h3>
@@ -103,7 +103,7 @@ function AboutPage() {
         ))}
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white p-5 md:p-8">
+      <section className="rp-card rounded-xl p-5 md:p-8">
         <div className="flex flex-wrap gap-2">
           <button
             type="button"
@@ -127,7 +127,7 @@ function AboutPage() {
           </button>
         </div>
 
-        <div className="mt-4 rounded-lg border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-5">
+        <div className="rp-soft-card mt-4 p-5">
           <h3 className="text-lg font-semibold text-[var(--rp-text)]">{activeTab === 'vision' ? 'Our Vision' : 'Our Mission'}</h3>
           <p className="mt-2 text-sm leading-7 text-slate-600">
             {activeTab === 'vision' ? tabContent.vision : tabContent.mission}
@@ -135,8 +135,8 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] p-6 md:p-8">
+      <section className="rp-card rounded-xl">
+        <div className="rp-band p-6 md:p-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Let&apos;s Work Together</p>

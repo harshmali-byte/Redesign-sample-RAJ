@@ -15,13 +15,13 @@ function ProductDetailPage() {
   const image = product.image || getImageByKeywords([product.name, ...(product.keywords || [])])
 
   return (
-    <div className="space-y-8">
+    <div className="rp-page-stack space-y-8">
       <Link to="/products" className="inline-flex items-center gap-2 text-xs font-semibold text-[var(--rp-primary)]">
         <FontAwesomeIcon icon={faArrowLeft} /> Back to Products
       </Link>
 
-      <section className="overflow-hidden rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="h-40 bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] px-6 py-6 sm:h-52 sm:px-10">
+      <section className="rp-card overflow-hidden rounded-xl">
+        <div className="rp-band h-40 px-6 py-6 sm:h-52 sm:px-10">
           <div className="flex h-full items-center justify-between gap-6">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Product</p>

@@ -45,9 +45,9 @@ function HomePage() {
   )
 
   return (
-    <div className="space-y-8">
+    <div className="rp-page-stack space-y-8">
 
-      <section className="grid gap-8 rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:grid-cols-[1.08fr_0.92fr] lg:p-8">
+      <section className="rp-card grid gap-8 rounded-xl p-6 lg:grid-cols-[1.08fr_0.92fr] lg:p-8">
         <div className="px-1">
           <p className="inline-flex rounded-full border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--rp-primary)]">Trusted Since 1994</p>
           <h2 className="mt-4 max-w-xl text-[clamp(2.1rem,4.3vw,4rem)] font-extrabold leading-[0.96] tracking-[-0.03em] text-[var(--rp-text)]">
@@ -88,8 +88,8 @@ function HomePage() {
           </div>
         </div>
         <div className="relative rounded-[1.35rem] border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-3 shadow-[0_8px_20px_rgba(79,47,33,0.12)]">
-          <span className="absolute left-8 top-1.5 h-3 w-14 -rotate-[8deg] rounded-sm bg-[#e8cf6d]/85 shadow-sm" />
-          <span className="absolute right-8 top-4 rotate-[9deg] rounded border border-[#d38e54] bg-[#f5d8b6] px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[#b85a22]">
+          <span className="absolute left-8 top-1.5 h-3 w-14 -rotate-[8deg] rounded-sm bg-[#c9d8f1]/90 shadow-sm" />
+          <span className="absolute right-8 top-4 rotate-[9deg] rounded border border-[#8aa5cf] bg-[#e4ecfb] px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[#2a569f]">
             Made in Vadodara
           </span>
           {heroImage ? (
@@ -102,7 +102,7 @@ function HomePage() {
             <TextureBlock />
           )}
           <div className="absolute bottom-5 left-5 rounded-lg bg-[var(--rp-primary)] px-3 py-2 text-white shadow-lg">
-            <p className="text-[9px] font-semibold uppercase tracking-[0.14em] text-[#f0d7be]">Years of trust</p>
+            <p className="text-[9px] font-semibold uppercase tracking-[0.14em] text-[#d6e5ff]">Years of trust</p>
             <p className="text-3xl font-extrabold leading-none">{yearsTrust}</p>
           </div>
           <div className="absolute bottom-5 right-5 rounded-full bg-[var(--rp-accent)] px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.12em] text-white shadow-sm">
@@ -111,7 +111,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="grid grid-cols-2 gap-0 overflow-hidden rounded-xl border border-[var(--rp-border)] bg-white text-center sm:grid-cols-4">
+      <section className="rp-card grid grid-cols-2 gap-0 overflow-hidden rounded-xl text-center sm:grid-cols-4">
         {homeStats.map(([value, label]) => (
           <div key={label} className="border-r border-[var(--rp-border)] px-4 py-6 last:border-r-0 [&:nth-child(2)]:sm:border-r [&:nth-child(2)]:border-r-0">
             <p className="text-lg font-semibold text-[var(--rp-primary)]">{value}</p>
@@ -120,7 +120,7 @@ function HomePage() {
         ))}
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:p-8">
+      <section className="rp-card rounded-xl p-6 lg:p-8">
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <p className="inline-flex rounded-full border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--rp-accent)]">About Us</p>
@@ -160,14 +160,14 @@ function HomePage() {
         </div>
 
         <div className="mt-6 grid gap-4 md:grid-cols-2">
-          <article className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
+          <article className="rp-card rounded-xl p-5">
             <h3 className="text-base font-semibold text-[var(--rp-primary)]">Our Vision</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               EXPERIMENT - INNOVATE - DELIVER SATISFACTION TO CUSTOMER, while providing products at competitive costs
               with consistency in quality and service.
             </p>
           </article>
-          <article className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
+          <article className="rp-card rounded-xl p-5">
             <h3 className="text-base font-semibold text-[var(--rp-primary)]">Our Mission</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               Achieve industry leadership by continuously improving product management systems while complying with
@@ -177,7 +177,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:p-8">
+      <section className="rp-card rounded-xl p-6 lg:p-8">
         <SectionIntro
           eyebrow="Products"
           title="High quality corrugated packaging, made to spec."
@@ -190,7 +190,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white p-6 lg:p-8">
+      <section className="rp-card rounded-xl p-6 lg:p-8">
         <h2 className="rp-section-title mx-auto max-w-md text-center">
           Built on dependability and decades of expertise.
         </h2>
@@ -203,8 +203,8 @@ function HomePage() {
             ['Affordable Solutions', faBoxOpen, 'Designed as per requirement so cost and performance stay balanced.'],
             ['24/7 Support', faCheckCircle, 'Responsive assistance for uninterrupted packaging operations.'],
           ].map(([title, icon, text]) => (
-            <article key={title} className="rounded-xl border border-[var(--rp-border)] bg-white p-5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#ead6bd] text-[var(--rp-primary)]">
+            <article key={title} className="rp-card rounded-xl p-5">
+              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#e0e9f8] text-[var(--rp-primary)]">
                 <FontAwesomeIcon icon={icon} className="text-xs" />
               </div>
               <h3 className="mt-3 text-sm font-semibold text-slate-800">{title}</h3>
@@ -214,8 +214,8 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] p-8">
+      <section className="rp-card rounded-xl">
+        <div className="rp-band p-8">
         <div className="grid gap-8 md:grid-cols-[1.1fr_1fr] md:items-center">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Request Consultation</p>

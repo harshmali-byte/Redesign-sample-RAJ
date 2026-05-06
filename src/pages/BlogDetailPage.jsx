@@ -52,7 +52,7 @@ function BlogDetailPage() {
         <FontAwesomeIcon icon={faArrowLeft} /> Back to Blog
       </Link>
 
-        <article className="rounded-md border border-[#c6d2cd] bg-white p-6 sm:p-8">
+        <article className="rp-card rounded-md p-6 sm:p-8">
         <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--rp-accent)]">
           {post.category} · {post.date}
         </p>
@@ -81,7 +81,7 @@ function BlogDetailPage() {
           </div>
         </article>
 
-        <section className="rounded-md border border-[#c6d2cd] bg-white p-6">
+        <section className="rp-card rounded-md p-6">
           <h2 className="text-lg font-semibold text-[var(--rp-text)]">Leave a Comment</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <input
@@ -105,7 +105,7 @@ function BlogDetailPage() {
           </button>
         </section>
 
-        <section className="rounded-md border border-[#c6d2cd] bg-white p-6">
+        <section className="rp-card rounded-md p-6">
           <h2 className="text-lg font-semibold text-[var(--rp-text)]">Related Articles</h2>
           <div className="mt-4 grid gap-3 md:grid-cols-3">
           {relatedPosts.map((item) => (

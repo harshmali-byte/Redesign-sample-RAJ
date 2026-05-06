@@ -6,10 +6,10 @@ function ProductsPage() {
   const allProducts = getAllProducts()
 
   return (
-    <div className="space-y-8">
+    <div className="rp-page-stack space-y-8">
       
 
-      <section className="rounded-3xl border border-[var(--rp-border)] bg-white p-8">
+      <section className="rp-card rounded-3xl p-8">
         <SectionIntro
           eyebrow="Our Products"
           title="Industrial packaging range for bulk business requirements."
@@ -27,3 +27,5 @@ function ProductsPage() {
 }
 
 export default ProductsPage
+
+

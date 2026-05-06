@@ -6,9 +6,9 @@ import { getImageForBlogPost } from '../utils/blogImages'
 
 function BlogThumb({ index, image, title }) {
   const tones = [
-    'from-[#f3dfc6] to-[#e5c8a6]',
-    'from-[#f5e4ce] to-[#dfbb92]',
-    'from-[#f0dac0] to-[#d9b183]',
+    'from-[#dce8f9] to-[#b9cae8]',
+    'from-[#e3ecfb] to-[#c3d3ed]',
+    'from-[#d7e5f8] to-[#adc2e3]',
   ]
   const tone = tones[index % tones.length]
 
@@ -34,12 +34,12 @@ function BlogThumb({ index, image, title }) {
 
 function BlogPage() {
   return (
-    <div className="space-y-8">
+    <div className="rp-page-stack space-y-8">
       
 
       <section className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {blogPosts.map((post, index) => (
-          <article key={post.slug} className="rounded-md border border-[var(--rp-border)] bg-white p-3">
+          <article key={post.slug} className="rp-card rounded-md p-3">
             <BlogThumb index={index} image={getImageForBlogPost(post)} title={post.title} />
             <div className="pt-3">
               <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-400">

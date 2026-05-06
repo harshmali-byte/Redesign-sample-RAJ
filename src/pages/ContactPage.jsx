@@ -5,9 +5,9 @@ import { company } from '../data/siteContent'
 
 function ContactPage() {
   return (
-    <div className="space-y-8">
-      <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] p-6 sm:p-8">
+    <div className="rp-page-stack space-y-8">
+      <section className="rp-card overflow-hidden rounded-lg">
+        <div className="rp-band h-44 p-6 sm:p-8">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Contact Us</p>
             <h1 className="rp-page-title mt-2">
@@ -21,7 +21,7 @@ function ContactPage() {
       </section>
 
       <section className="grid gap-4 lg:grid-cols-[1.05fr_0.95fr]">
-        <article className="rounded-xl border border-[var(--rp-border)] bg-white p-6">
+        <article className="rp-card rounded-xl p-6">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--rp-primary)]">Contact Information</p>
           <ul className="mt-4 space-y-4 text-sm text-slate-700">
             <li className="flex items-start gap-3">
@@ -46,7 +46,7 @@ function ContactPage() {
             </li>
           </ul>
 
-          <div className="mt-6 rounded-lg border border-[var(--rp-border)] bg-[var(--rp-soft-surface)] p-4">
+          <div className="rp-soft-card mt-6 p-4">
             <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Quick Note</p>
             <p className="mt-2 text-sm text-slate-600">
               For faster response, share product type, quantity and timeline in your first message.
@@ -54,7 +54,7 @@ function ContactPage() {
           </div>
         </article>
 
-        <article className="rounded-xl border border-[var(--rp-border)] bg-white p-6">
+        <article className="rp-card rounded-xl p-6">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--rp-primary)]">Send Inquiry</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <input
@@ -92,8 +92,8 @@ function ContactPage() {
         </article>
       </section>
 
-      <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#f3dfc6_0%,#f8ecdd_40%,#efd7bb_100%)] p-6">
+      <section className="rp-card rounded-xl">
+        <div className="rp-band p-6">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--rp-accent)]">Quick Actions</p>
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
           <a href={`tel:${company.phone}`} className="rp-btn-outline rp-clickable rounded-md px-4 py-3 text-center text-sm font-semibold text-[var(--rp-primary)]">
