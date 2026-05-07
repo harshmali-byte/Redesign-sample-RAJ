@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --rp-bg: #d4b27e;
-  --rp-surface: #e5c58f;
-  --rp-soft-surface: #dbb980;
+  --rp-bg: #d6c1a2;
+  --rp-surface: #f1e0c3;
+  --rp-soft-surface: #f1e0c3;
   --rp-border: #be955f;
   --rp-text: #1f2f6a;
   --rp-muted: #4f5465;
