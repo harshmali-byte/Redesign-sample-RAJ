@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
+  faArrowRight,
   faBars,
   faChevronRight,
   faCircleXmark,
@@ -98,39 +99,52 @@ function Layout() {
         <Outlet />
       </main>
 
-      <footer className="mt-10 border-t border-[var(--rp-border)] bg-white">
-        <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-3">
-          <div>
-            <p className="text-sm font-bold text-slate-900">{company.name}</p>
-            <p className="mt-2 text-xs text-slate-500">
-              Established in {company.founded}, Raj Packers serves B2B packaging requirements with dependable quality.
-            </p>
-          </div>
-          <div className="space-y-3 text-xs text-slate-600">
-            <p className="font-semibold uppercase tracking-wide text-[var(--rp-primary)]">Contact</p>
-            <p className="flex items-start gap-2 leading-relaxed">
-              <FontAwesomeIcon icon={faLocationDot} className="mt-1 text-[var(--rp-primary)]" /> {company.address}
-            </p>
-            <p className="flex items-center gap-2">
-              <FontAwesomeIcon icon={faPhone} className="text-[var(--rp-primary)]" /> {company.phoneDisplay}
-            </p>
-            <p className="flex items-center gap-2">
-              <FontAwesomeIcon icon={faEnvelope} className="text-[var(--rp-primary)]" /> {company.email}
-            </p>
-          </div>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-[var(--rp-primary)]">Quick Links</p>
-            <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
-              {navLinks.map((link) => (
-                <NavLink key={link.label} to={link.to} className="rp-link text-slate-600">
-                  {link.label}
-                </NavLink>
-              ))}
+      <footer className="mt-10 border-t border-[var(--rp-border)] bg-[var(--rp-bg)]">
+        <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6">
+          <div className="rp-card rounded-2xl p-5 md:p-6">
+            <div className="grid gap-6 md:grid-cols-[1fr_1.1fr_1fr]">
+              <div className="md:pr-4 md:border-r md:border-[var(--rp-border)]">
+                <div className="flex items-center gap-2">
+                  {logoImage ? <img src={logoImage} alt={`${company.name} logo`} className="h-8 w-8 rounded-full border border-[var(--rp-border)] p-1 bg-white" /> : null}
+                  <p className="text-2xl font-bold text-[var(--rp-primary)]">{company.name}</p>
+                </div>
+                <p className="mt-3 text-sm text-slate-600">
+                  Established in {company.founded}, Raj Packers serves B2B packaging requirements with dependable quality.
+                </p>
+                <Link to="/contact" className="rp-btn-primary rp-clickable mt-4 inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold">
+                  Get Quote <FontAwesomeIcon icon={faArrowRight} className="text-xs" />
+                </Link>
+              </div>
+
+              <div className="md:px-4 md:border-r md:border-[var(--rp-border)]">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--rp-primary)]">Contact</p>
+                <div className="mt-3 space-y-3 text-sm text-slate-600">
+                  <p className="flex items-start gap-2 leading-relaxed">
+                    <FontAwesomeIcon icon={faLocationDot} className="mt-1 text-[var(--rp-primary)]" /> {company.address}
+                  </p>
+                  <a href={`tel:${company.phone}`} className="rp-link flex items-center gap-2">
+                    <FontAwesomeIcon icon={faPhone} className="text-[var(--rp-primary)]" /> {company.phoneDisplay}
+                  </a>
+                  <a href={`mailto:${company.email}`} className="rp-link flex items-center gap-2">
+                    <FontAwesomeIcon icon={faEnvelope} className="text-[var(--rp-primary)]" /> {company.email}
+                  </a>
+                </div>
+              </div>
+
+              <div className="md:pl-4">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--rp-primary)]">Quick Links</p>
+                <div className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
+                  {navLinks.map((link) => (
+                    <NavLink key={link.label} to={link.to} className="rp-link inline-flex items-center gap-2 text-slate-600">
+                      <FontAwesomeIcon icon={faChevronRight} className="text-[10px]" />
+                      {link.label}
+                    </NavLink>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-        <div className="border-t border-[var(--rp-border)] bg-[var(--rp-soft-surface)] py-4 text-center text-xs text-slate-500">
-          Copyright © 2021 Raj Packers
+          <p className="mt-4 text-center text-xs text-slate-500">Copyright © {new Date().getFullYear()} Raj Packers</p>
         </div>
       </footer>
     </div>

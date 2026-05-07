@@ -36,7 +36,7 @@ function BlogPage() {
   return (
     <div className="space-y-8">
       <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#d8e5cf_0%,#ffffff_35%,#f3ddbf_100%)] p-6 sm:p-8">
+        <div className="h-44 bg-[var(--rp-soft-surface)] p-6 sm:p-8">
           <div className="max-w-lg">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Blog</p>
             <h1 className="rp-page-title mt-2">

@@ -7,7 +7,7 @@ function ContactPage() {
   return (
     <div className="space-y-8">
       <section className="overflow-hidden rounded-lg border border-[var(--rp-border)] bg-white">
-        <div className="h-44 bg-[linear-gradient(90deg,#dfe7f9_0%,#ffffff_40%,#f7dfcf_100%)] p-6 sm:p-8">
+        <div className="h-44 bg-[var(--rp-soft-surface)] p-6 sm:p-8">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rp-accent)]">Contact Us</p>
             <h1 className="rp-page-title mt-2">
@@ -93,7 +93,7 @@ function ContactPage() {
       </section>
 
       <section className="rounded-xl border border-[var(--rp-border)] bg-white">
-        <div className="bg-[linear-gradient(90deg,#dfe7f9_0%,#ffffff_40%,#f7dfcf_100%)] p-6">
+        <div className="bg-[var(--rp-soft-surface)] p-6">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--rp-accent)]">Quick Actions</p>
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
           <a href={`tel:${company.phone}`} className="rp-btn-outline rp-clickable rounded-md px-4 py-3 text-center text-sm font-semibold text-[var(--rp-primary)]">

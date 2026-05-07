@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --rp-bg: #f5f5f4;
-  --rp-surface: #ffffff;
-  --rp-soft-surface: #f6f6f3;
-  --rp-border: #e7e5e4;
-  --rp-text: #1f2937;
-  --rp-muted: #6b7280;
-  --rp-primary: #111b4a;
-  --rp-primary-2: #182558;
-  --rp-accent: #fb8c29;
+  --rp-bg: #f1eadf;
+  --rp-surface: #f8f2e8;
+  --rp-soft-surface: #efe6d8;
+  --rp-border: #ddcfbd;
+  --rp-text: #1e2f57;
+  --rp-muted: #6c665f;
+  --rp-primary: #1d2f63;
+  --rp-primary-2: #2a3f77;
+  --rp-accent: #b38d62;
 }
 
 html {
@@ -61,8 +61,8 @@ button:disabled,
 }
 
 .rp-btn-primary:hover {
-  background: #0b1338;
-  box-shadow: 0 6px 16px rgba(17, 27, 74, 0.22);
+  background: color-mix(in srgb, var(--rp-primary) 88%, #000 12%);
+  box-shadow: 0 6px 16px rgba(29, 47, 99, 0.24);
 }
 
 .rp-btn-accent {
@@ -72,8 +72,8 @@ button:disabled,
 }
 
 .rp-btn-accent:hover {
-  background: #f17808;
-  box-shadow: 0 6px 16px rgba(251, 140, 41, 0.28);
+  background: color-mix(in srgb, var(--rp-accent) 84%, #000 16%);
+  box-shadow: 0 6px 16px rgba(182, 144, 99, 0.3);
 }
 
 .rp-btn-outline {
@@ -161,6 +161,19 @@ button:disabled,
 
 .rp-link:hover {
   color: var(--rp-primary);
+}
+
+/* Keep utility backgrounds aligned with theme surfaces */
+.bg-white {
+  background-color: var(--rp-surface) !important;
+}
+
+.bg-white\/95 {
+  background-color: color-mix(in srgb, var(--rp-surface) 95%, transparent) !important;
+}
+
+.bg-white\/85 {
+  background-color: color-mix(in srgb, var(--rp-surface) 85%, transparent) !important;
 }
 
 .rp-page-title {
